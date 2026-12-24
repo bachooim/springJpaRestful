@@ -8,6 +8,7 @@ import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
+import org.springframework.test.context.bean.override.mockito.MockitoBean;
 
 import java.util.List;
 
@@ -19,6 +20,7 @@ public class MemberServiceTests {
     private MemberRepository memberRepository;
     @Autowired
     private MemberService memberService;
+
 
     @AfterEach
     public void doAfterEach() {
